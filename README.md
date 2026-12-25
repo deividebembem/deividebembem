@@ -31,7 +31,7 @@ Transformo ideias em aplicações úteis unindo prática em **HTML5, CSS3, JavaS
 
 ---
 
-### 💻 Projetos em Destaque
+### 💻 Projetos
 
 | Projeto | Descrição | Tecnologias |
 | :--- | :--- | :--- |
